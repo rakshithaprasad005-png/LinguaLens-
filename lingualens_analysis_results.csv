@@ -1,0 +1,6 @@
+review,word_count,sentence_count,predicted_sentiment,polarity
+The movie was excellent and the acting was wonderful.,4,1,Positive,0.6666666666666666
+The film was boring and the story was terrible.,4,1,Negative,-1.0
+The movie was good but the ending was disappointing.,4,1,Neutral,0.04999999999999999
+Amazing performances and beautiful cinematography.,4,1,Positive,0.7250000000000001
+Poor direction and a very disappointing experience.,4,1,Negative,-0.5900000000000001
